@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="mk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Достоинствена работа за достоинствен живот</title>
+<meta name="description" content="Панел дискусија · 17.12.2026 · 18:00 · Кино Манаки, Битола">
+<meta property="og:title" content="Достоинствена работа за достоинствен живот – од идеја до реалност">
+<meta property="og:description" content="Панел дискусија · 17 декември 2026 · 18:00 · Кино Манаки, Битола">
+<meta name="theme-color" content="#d80000">
+<link rel="icon" href="assets/lion.png">
+<style>
+@font-face { font-family: "Mont"; src: url("assets/Montserrat.ttf"); font-weight: 100 900; font-display: swap; }
+:root { --red: #d80000; --red-dk: #a30000; --ink: #111; --ink-2: #3c3c3c; --mute: #767676; --line: rgba(17,17,17,.12); --bg: #fff; --card: #fff; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: "Mont", system-ui, sans-serif; color: var(--ink); background: #f4f4f4; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+
+/* hero */
+.hero { position: relative; overflow: hidden; background: radial-gradient(120% 90% at 50% 30%, #fff 0%, #fafafa 60%, #efefef 100%); padding: 22px 0 56px; }
+.hero .photo { position: absolute; inset: 0; background: url("assets/bg.jpg") center 30% / cover; opacity: .09; filter: grayscale(1); }
+.hero .wm { position: absolute; right: -120px; top: 70px; width: 420px; opacity: .07; pointer-events: none; }
+.rib { position: absolute; pointer-events: none; }
+.rib.bl { left: 0; bottom: 0; width: 62%; max-width: 420px; height: 120px; }
+.rib.tr { right: 0; top: 0; width: 44%; max-width: 300px; height: 90px; }
+.top { position: relative; display: flex; align-items: center; gap: 12px; }
+.top img { height: 38px; }
+.top .bar { width: 3px; height: 32px; background: var(--red); border-radius: 2px; }
+.top b { display: block; font-weight: 900; font-size: 17px; line-height: 1; }
+.top span { display: block; margin-top: 3px; font-weight: 800; font-size: 10.5px; letter-spacing: .3em; color: var(--red); text-transform: uppercase; }
+.hero .in { position: relative; margin-top: 64px; }
+.pill { display: inline-block; background: var(--red); color: #fff; font-weight: 900; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; padding: 7px 18px 8px; border-radius: 999px; box-shadow: 0 8px 20px rgba(216,0,0,.22); }
+h1 { margin-top: 20px; font-weight: 900; font-size: clamp(31px, 8.6vw, 56px); line-height: 1.02; letter-spacing: -.01em; text-transform: uppercase; text-wrap: balance; }
+h1 .red { display: block; color: var(--red); margin-top: 6px; }
+.meta { margin-top: 26px; display: grid; gap: 10px; }
+.meta div { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 17px; text-transform: uppercase; }
+.meta svg { width: 22px; height: 22px; flex: none; stroke: var(--red); fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.btns { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { appearance: none; border: 0; cursor: pointer; font: inherit; font-weight: 800; font-size: 15px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; padding: 13px 20px; border-radius: 999px; min-height: 48px; }
+.btn.red { background: var(--red); color: #fff; box-shadow: 0 10px 22px rgba(216,0,0,.22); }
+.btn.ghost { background: #fff; color: var(--ink); border: 2px solid var(--ink); }
+.btn svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.btn:active { transform: scale(.97); }
+@media (max-width: 420px) { .btn { padding: 12px 15px; font-size: 14px; gap: 7px; } .btns, .msg .row { gap: 8px; } }
+
+/* sections */
+section { padding: 44px 0 0; }
+.kick { display: flex; align-items: center; gap: 12px; font-weight: 900; font-size: 13px; letter-spacing: .22em; text-transform: uppercase; color: var(--mute); }
+.kick::before { content: ""; width: 34px; height: 4px; border-radius: 2px; background: var(--red); }
+h2 { margin-top: 10px; font-weight: 900; font-size: 27px; line-height: 1.1; text-transform: uppercase; }
+
+/* message */
+.msg { position: relative; margin-top: 18px; background: var(--red); color: #fff; border-radius: 24px; padding: 26px 24px 22px; overflow: hidden; box-shadow: 0 18px 40px rgba(216,0,0,.25); }
+.msg .wm { position: absolute; right: -60px; bottom: -40px; width: 230px; opacity: .1; filter: brightness(0) invert(1); }
+.msg .icons { display: flex; gap: 10px; }
+.msg .ic { width: 52px; height: 52px; border-radius: 50%; background: #fff; display: grid; place-items: center; }
+.msg .ic svg { width: 32px; height: 32px; fill: none; stroke: var(--red); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.msg p { position: relative; margin-top: 18px; font-weight: 800; font-size: 22px; line-height: 1.35; text-wrap: pretty; min-height: 4em; transition: opacity .25s; }
+.msg .row { position: relative; margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+.msg .btn { background: #fff; color: var(--red); }
+.msg .btn.line { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.7); }
+.msg .count { position: relative; margin-top: 14px; font-weight: 700; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; opacity: .8; }
+
+/* people */
+.people { margin-top: 18px; display: grid; gap: 12px; }
+.person { background: var(--card); border-radius: 18px; padding: 20px 20px 20px 22px; border-left: 6px solid var(--red); box-shadow: 0 6px 18px rgba(0,0,0,.05); }
+.person .tag { font-weight: 900; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--red); }
+.person h3 { margin-top: 6px; font-weight: 900; font-size: 21px; line-height: 1.15; text-transform: uppercase; }
+.person p { margin-top: 8px; font-weight: 600; font-size: 15px; line-height: 1.45; color: var(--ink-2); }
+.person.mod { background: #111; color: #fff; border-left-color: var(--red); }
+.person.mod p { color: rgba(255,255,255,.78); }
+
+/* organizers / footer */
+.org { margin-top: 18px; background: #fff; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 6px 18px rgba(0,0,0,.05); }
+.org img { height: 30px; width: auto; align-self: flex-start; }
+.org p { font-weight: 600; font-size: 16px; line-height: 1.45; color: var(--ink-2); }
+.org b { color: var(--ink); font-weight: 900; }
+footer { margin-top: 48px; position: relative; overflow: hidden; background: #fff; padding: 40px 0 calc(44px + env(safe-area-inset-bottom)); text-align: center; border-top: 1px solid var(--line); }
+footer .t { font-weight: 900; font-size: 26px; line-height: 1.1; text-transform: uppercase; }
+footer .t span { color: var(--red); }
+footer .s { margin-top: 10px; font-weight: 600; font-size: 14px; color: var(--mute); }
+footer img { margin-top: 24px; height: 34px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="photo"></div>
+  <img class="wm" src="assets/lion.png" alt="">
+  <svg class="rib bl" viewBox="0 0 420 120" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#a30000"/><stop offset="1" stop-color="#d80000"/></linearGradient></defs>
+    <polygon points="0,120 0,70 300,120" fill="url(#g1)"/>
+    <polygon points="0,56 0,50 420,120 390,120" fill="#d80000"/>
+  </svg>
+  <svg class="rib tr" viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true">
+    <polygon points="300,0 300,50 60,0" fill="url(#g1)"/>
+    <polygon points="300,64 300,70 0,4 0,0 20,0" fill="#d80000"/>
+  </svg>
+  <div class="wrap">
+    <div class="top"><img src="assets/lion.png" alt=""><div class="bar"></div><div><b>ВМРО-ДПМНЕ</b><span>Битола</span></div></div>
+    <div class="in">
+      <div class="pill">Панел дискусија</div>
+      <h1>Достоинствена работа за достоинствен живот&nbsp;– <span class="red">од идеја до реалност</span></h1>
+      <div class="meta">
+        <div><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>17 декември 2026 | 18:00</div>
+        <div><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Кино Манаки, Битола</div>
+      </div>
+      <div class="btns">
+        <button class="btn red" id="ics"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M12 13v5M9.5 15.5h5"/></svg>Додај во календар</button>
+        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%D0%9A%D0%B8%D0%BD%D0%BE+%D0%9C%D0%B0%D0%BD%D0%B0%D0%BA%D0%B8+%D0%91%D0%B8%D1%82%D0%BE%D0%BB%D0%B0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Мапа</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <div class="kick">Порака за тебе</div>
+    <div class="msg">
+      <img class="wm" src="assets/lion.png" alt="">
+      <div class="icons">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="7.5" cy="12" r="4"/><circle cx="7.5" cy="12" r="1.3"/><path d="M11.5 12H21M18 12v3M15.2 12v2.2"/></svg></div>
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 10h12v4a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H15.6"/><path d="M8 3.5c-.8 1 .8 2 0 3M12 3.5c-.8 1 .8 2 0 3"/></svg></div>
+      </div>
+      <p id="msg"></p>
+      <div class="row">
+        <button class="btn" id="next"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg>Друга порака</button>
+        <button class="btn line" id="share"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Сподели</button>
+      </div>
+      <div class="count" id="count"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kick">Учесници</div>
+    <h2>Модератор и панелисти</h2>
+    <div class="people">
+      <div class="person mod"><div class="tag">Модератор</div><h3>Гордана Попчевска</h3><p>Дипломиран економист, член на Централната комисија за труд, социјална политика, демографија и родови прашања</p></div>
+      <div class="person"><div class="tag">Панелист</div><h3>Проф. д-р Лазар Јовевски</h3><p>Редовен професор по трудово право на Правниот факултет „Јустинијан Први“ и советник на Претседателот на Владата на Република Македонија</p></div>
+      <div class="person"><div class="tag">Панелист</div><h3>Марјан Ристески</h3><p>Заменик-министер за економија и труд</p></div>
+      <div class="person"><div class="tag">Панелист</div><h3>Пеце Милевски</h3><p>Пратеник во Собранието на Република Македонија</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="kick">Организатори</div>
+    <div class="org">
+      <img src="assets/logo_color.png" alt="ВМРО-ДПМНЕ">
+      <p><b>ОК ВМРО-ДПМНЕ Битола</b> и Комисија за труд, социјална политика, демографија и родови прашања</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="t">Ви благодариме <span>што сте дел<br>од нашата трибина!</span></div>
+    <div class="s">Заедно за достоинствена работа, достоинствен живот и просперитетна иднина.</div>
+    <img src="assets/logo_color.png" alt="ВМРО-ДПМНЕ">
+  </div>
+</footer>
+
+<script>
+const M = [
+  "Секоја голема промена започнува со чесен труд и јасна визија. Земи го клучот и биди дел од реализацијата!",
+  "Достоинствената работа е темел на секое здраво семејство и силна заедница. Заедно градиме сигурна иднина!",
+  "Клучот за напредок е во вредните раце и праведните услови за секој работник. Ви благодариме што сте со нас!",
+  "По добриот труд, следува мирен одмор. Затопли го денот и сподели ги идеите за подобра Битола!",
+  "Вистинскиот развој доаѓа кога идеите стануваат реалност, а трудот се цени и почитува. Заедно можеме повеќе!",
+  "Сигурни работнички права, праведна плата и можности за младите да останат дома – тоа е нашата заедничка цел!",
+  "Твојот глас и твојот труд се клучот за промените. Ви благодариме што сте дел од нашата трибина!",
+  "Од идеја до реалност – чекор по чекор, со работа, почит и одговорност кон секој граѓанин!",
+  "По добриот труд, следува мирен одмор. Свари си шолја топол чај, земи го твојот клуч и биди дел од решенијата што ги градиме заедно!",
+  "Секоја добра идеја има свој клуч за да стане реалност. Заедно за сигурни работнички права, праведна плата и вистински развој. Ви благодариме што сте дел од промените!",
+];
+const msgEl = document.getElementById('msg'), countEl = document.getElementById('count');
+let i = parseInt(new URLSearchParams(location.search).get('p'), 10) - 1;
+if (!(i >= 0 && i < M.length)) i = Math.floor(Math.random() * M.length);
+function render() { msgEl.textContent = M[i]; countEl.textContent = `Порака ${i + 1} од ${M.length}`; }
+render();
+document.getElementById('next').onclick = () => {
+  msgEl.style.opacity = 0;
+  setTimeout(() => { i = (i + 1) % M.length; render(); msgEl.style.opacity = 1; }, 220);
+};
+document.getElementById('share').onclick = async () => {
+  const url = location.origin + location.pathname + '?p=' + (i + 1);
+  const data = { title: 'Достоинствена работа за достоинствен живот', text: M[i], url };
+  try {
+    if (navigator.share) await navigator.share(data);
+    else { await navigator.clipboard.writeText(M[i] + '\n' + url); document.getElementById('share').lastChild.textContent = 'Копирано!'; }
+  } catch (e) {}
+};
+document.getElementById('ics').onclick = () => {
+  const ics = [
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//VMRO-DPMNE Bitola//Tribina//MK', 'BEGIN:VEVENT',
+    'UID:tribina-20261217@vmro-bitola', 'DTSTAMP:20261215T000000Z',
+    'DTSTART:20261217T170000Z', 'DTEND:20261217T190000Z',
+    'SUMMARY:Достоинствена работа за достоинствен живот – од идеја до реалност',
+    'LOCATION:Кино Манаки\\, Битола',
+    'DESCRIPTION:Панел дискусија. Модератор: Гордана Попчевска. Панелисти: Проф. д-р Лазар Јовевски\\, Марјан Ристески\\, Пеце Милевски.',
+    'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
+  a.download = 'tribina-17-12-2026.ics'; a.click();
+};
+</script>
+</body>
+</html>
